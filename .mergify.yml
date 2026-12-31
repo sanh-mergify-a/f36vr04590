@@ -1,0 +1,9 @@
+merge_protections:
+  - name: CI and review
+    if:
+      - base = main
+    success_conditions:
+      - check-success = ci
+      - "#approved-reviews-by >= 1"
+merge_protections_settings:
+  reporting_method: deployments
